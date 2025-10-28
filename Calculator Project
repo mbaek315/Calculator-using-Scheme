@@ -1,0 +1,15 @@
+(define calculator
+  (lambda (label x y)
+    (cond 
+      [(= label 1) (- x y)]
+      [(= label 2) (+ x y)]
+      [(= label 3) (* x y)]
+      [(= label 4) (/ x y)]
+  [else "DNE"])))
+
+(calculator 1 5 4)
+(calculator 2 10 10)
+(calculator 3 1260 67)
+(calculator 4 10922903 49421)
+(calculator 5 20 40)
+  
